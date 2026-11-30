@@ -24,6 +24,7 @@ I am currently a second-year Ph.D. student in the School of Computer Science and
 3. **Generative Recommender Systems**: Generative recommender systems leverage auto-encoding models, auto-regressive models, and large language models to generate personalized recommendations. In contrast to traditional recommendation methods that primarily depend on user-item interaction data, generative models introduce novel paradigms for conceptualizing and delivering recommendations, enabling more flexible and creative recommendation strategies.
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 [From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models](https://arxiv.org/abs/2411.16122) has been accepted for publication.
 - *2026.11*: &nbsp;🎉🎉 [UniRank: Benchmarking Ranking Models for Unified Sequential Modeling and Feature Interaction](https://arxiv.org/pdf/2607.19987) is accepted by the SIGKDD Conference on Knowledge Discovery and Data Mining (KDD'27).
 - *2026.08*: &nbsp;🎉🎉 One paper on a unified Mixture-of-Experts and Transformer architecture for multi-domain recommendation is accepted by the ACM International Conference on Information and Knowledge Management (CIKM'26).
 - *2026.06*: &nbsp;🎉🎉 Winning Top 1% (4th) place in the preliminary round of the Tencent Advertising Algorithm Competition 2026.
@@ -136,7 +137,7 @@ Wenjie Chen, Yi Zhang, **Honghao Li**, Lei Sang, Yiwen Zhang (TCSS'24, CCF C, JC
 1. [**Large Language Model Aided QoS Prediction for Service Recommendation**](https://arxiv.org/pdf/2408.02223?).
 Huiying Liu, Zekun Zhang, **Honghao Li**, Qilin Wu, and Yiwen Zhang (ICWS'25, CCF B)
 
-1. [**From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models**](https://arxiv.org/pdf/2405.04942).
+1. [**From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models**](https://arxiv.org/abs/2411.16122) (**Accepted**).
 **Honghao Li**, Lei Sang, Yi Zhang, Guangming Cui, Yiwen Zhang
 
 1. [**Quadratic Interest Network for Multimodal Click-Through Rate Prediction**](https://arxiv.org/pdf/2504.17699).
