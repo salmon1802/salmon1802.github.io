@@ -49,6 +49,16 @@ I am currently a second-year Ph.D. student in the School of Computer Science and
 </div>
 </div>
 
+<div class='paper-box' markdown="1">
+<div markdown="1">
+
+[From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models](https://arxiv.org/abs/2411.16122) (**Accepted**)
+
+**Honghao Li**, Lei Sang, Yi Zhang, Guangming Cui, Yiwen Zhang.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CIKM 2026</div><img src='https://github.com/user-attachments/assets/264cf227-bc9a-41b1-b916-e544403d8af2' alt="MoEFormer architecture" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -136,9 +146,6 @@ Wenjie Chen, Yi Zhang, **Honghao Li**, Lei Sang, Yiwen Zhang (TCSS'24, CCF C, JC
 
 1. [**Large Language Model Aided QoS Prediction for Service Recommendation**](https://arxiv.org/pdf/2408.02223?).
 Huiying Liu, Zekun Zhang, **Honghao Li**, Qilin Wu, and Yiwen Zhang (ICWS'25, CCF B)
-
-1. [**From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models**](https://arxiv.org/abs/2411.16122) (**Accepted**).
-**Honghao Li**, Lei Sang, Yi Zhang, Guangming Cui, Yiwen Zhang
 
 1. [**Quadratic Interest Network for Multimodal Click-Through Rate Prediction**](https://arxiv.org/pdf/2504.17699).
 **Honghao Li**, Hanwei Li, Jing Zhang, Yi Zhang, Ziniu Yu, Lei Sang, Yiwen Zhang
