@@ -24,7 +24,7 @@ I am currently a second-year Ph.D. student in the School of Computer Science and
 3. **Generative Recommender Systems**: Generative recommender systems leverage auto-encoding models, auto-regressive models, and large language models to generate personalized recommendations. In contrast to traditional recommendation methods that primarily depend on user-item interaction data, generative models introduce novel paradigms for conceptualizing and delivering recommendations, enabling more flexible and creative recommendation strategies.
 
 # 🔥 News
-- *2026.11*: &nbsp;🎉🎉 [From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models](https://arxiv.org/abs/2411.16122) has been accepted for publication.
+- *2026.11*: &nbsp;🎉🎉 [From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models](https://arxiv.org/abs/2411.16122) has been accepted by ACM Transactions on Information Systems (TOIS’27).
 - *2026.11*: &nbsp;🎉🎉 [UniRank: Benchmarking Ranking Models for Unified Sequential Modeling and Feature Interaction](https://arxiv.org/pdf/2607.19987) is accepted by the SIGKDD Conference on Knowledge Discovery and Data Mining (KDD'27).
 - *2026.08*: &nbsp;🎉🎉 One paper on a unified Mixture-of-Experts and Transformer architecture for multi-domain recommendation is accepted by the ACM International Conference on Information and Knowledge Management (CIKM'26).
 - *2026.06*: &nbsp;🎉🎉 Winning Top 1% (4th) place in the preliminary round of the Tencent Advertising Algorithm Competition 2026.
@@ -49,10 +49,10 @@ I am currently a second-year Ph.D. student in the School of Computer Science and
 </div>
 </div>
 
-<div class='paper-box' markdown="1">
-<div markdown="1">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TOIS 2027</div><a href="{{ '/images/KDEF.png' | relative_url }}"><img src="{{ '/images/KDEF.png' | relative_url }}" alt="KDEF architecture diagram" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
 
-[From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models](https://arxiv.org/abs/2411.16122) (**Accepted**)
+[From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models](https://arxiv.org/abs/2411.16122) (**TOIS’27, CCF A**) [[Code](https://github.com/salmon1802/KDEF)]
 
 **Honghao Li**, Lei Sang, Yi Zhang, Guangming Cui, Yiwen Zhang.
 
