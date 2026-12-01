@@ -42,7 +42,9 @@ I am currently a second-year Ph.D. student in the School of Computer Science and
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><a href="{{ '/images/TQD.png' | relative_url }}"><img src="{{ '/images/TQD.png' | relative_url }}" alt="TQD architecture diagram comparing single-token and multi-token modeling" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
-[TQD: Tokenized Quadratic Decoder for Recommender Systems](https://openreview.net/forum?id=BL8430YnJl) (**AAAI’27**) [[Code](https://github.com/salmon1802/TQD)]
+[TQD: Tokenized Quadratic Decoder for Recommender Systems](https://openreview.net/forum?id=BL8430YnJl) (**AAAI’27, CCF A**) [[Code](https://github.com/salmon1802/TQD)]
+
+**Honghao Li**, Yiwen Zhang, Yi Zhang, Lei Sang, Jieming Zhu, Rui Zhong.
 
 </div>
 </div>
