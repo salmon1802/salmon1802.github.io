@@ -24,6 +24,7 @@ I am currently a second-year Ph.D. student in the School of Computer Science and
 3. **Generative Recommender Systems**: Generative recommender systems leverage auto-encoding models, auto-regressive models, and large language models to generate personalized recommendations. In contrast to traditional recommendation methods that primarily depend on user-item interaction data, generative models introduce novel paradigms for conceptualizing and delivering recommendations, enabling more flexible and creative recommendation strategies.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 [TQD: Tokenized Quadratic Decoder for Recommender Systems](https://openreview.net/forum?id=BL8430YnJl) has been accepted at AAAI’27.
 - *2026.11*: &nbsp;🎉🎉 [From Collapse to Stability: A Knowledge-Driven Ensemble Framework for Scaling Up Click-Through Rate Prediction Models](https://arxiv.org/abs/2411.16122) has been accepted by ACM Transactions on Information Systems (TOIS’27).
 - *2026.11*: &nbsp;🎉🎉 [UniRank: Benchmarking Ranking Models for Unified Sequential Modeling and Feature Interaction](https://arxiv.org/pdf/2607.19987) is accepted by the SIGKDD Conference on Knowledge Discovery and Data Mining (KDD'27).
 - *2026.08*: &nbsp;🎉🎉 One paper on a unified Mixture-of-Experts and Transformer architecture for multi-domain recommendation is accepted by the ACM International Conference on Information and Knowledge Management (CIKM'26).
@@ -37,6 +38,14 @@ I am currently a second-year Ph.D. student in the School of Computer Science and
 - *2025.04*: &nbsp;🎉🎉 Winning 2nd Place in the Web Conference 2025 Multimodal CTR Prediction Challenge Track.
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><a href="{{ '/images/TQD.png' | relative_url }}"><img src="{{ '/images/TQD.png' | relative_url }}" alt="TQD architecture diagram comparing single-token and multi-token modeling" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+[TQD: Tokenized Quadratic Decoder for Recommender Systems](https://openreview.net/forum?id=BL8430YnJl) (**AAAI’27**)
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2027</div><img src='https://raw.githubusercontent.com/salmon1802/UniRank/main/assets/figures/unirank_logo.png' alt="UniRank logo" width="100%" style="object-fit: contain; background: #fff; padding: 8px;"></div></div>
 <div class='paper-box-text' markdown="1">
