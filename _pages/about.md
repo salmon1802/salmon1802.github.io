@@ -169,7 +169,7 @@ Huiying Liu, Zekun Zhang, **Honghao Li**, Qilin Wu, and Yiwen Zhang (ICWS'25, CC
 - ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
 - AAAI Conference on Artificial Intelligence (AAAI)
 - ACM International Conference on Multimedia (ACM MM)
-- International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
+- ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)
 
 ## Journal Reviewer
 
